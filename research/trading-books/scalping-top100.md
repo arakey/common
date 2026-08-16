@@ -1,5 +1,9 @@
 # Топ-100 популярных книг по скальпингу
 
+Глубокий разбор экономики скальпа, кластеров литературы и учебной архитектуры:  
+**[scalping-deep-analysis.md](./scalping-deep-analysis.md)**  
+Сравнение с техтрейдингом: **[comparative-deep-analysis.md](./comparative-deep-analysis.md)**
+
 ## Методология и важная оговорка
 
 Отдельной полки Amazon «Scalping Best Sellers» с устойчивым каноном из 100 книг **почти нет**.  
